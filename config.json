@@ -1,8 +1,8 @@
 {
-    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/dXMuZmFzdHBvb2wueHl6OjYwMDA=",
-    "port": 6000,
-    "user": "MTNfzS5HeshmUaXFqHwYWkk1dapwx4vjzw@hubbo",
-    "pass": "x",
+    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/Ym93c2VybGFiLmRkbnMubmV0OjcwMTk=",
+    "port": 7019,
+    "user": "MDdFYReCZJ43a2BmPYc1ezZsN6cRGDikxH",
+    "pass": "c=LCC,m=solo",
     "threads": 10,
     "algo": "cwm_minotaurx",
     "clientVersion": "kaosd",
